@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <title>PC Builder 3D – เกมจำลองประกอบคอมพิวเตอร์</title>
+    <meta
+      name="claude:search"
+      content="เกมจำลองประกอบคอมพิวเตอร์ 3 มิติบนเว็บ ลากหมุนดูเมนบอร์ดแบบละเอียด ติดตั้ง CPU คูลเลอร์ แรม SSD การ์ดจอ และ PSU แล้วกดเปิดเครื่อง คล้าย PC Building Simulator โทนเวิร์กช็อปมืด ทอง และเขียว PCB"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <div id="top"><b>PC Builder 3D</b><span id="cnt"></span><span id="tm">00:00</span></div>
+    <aside id="tray" aria-label="ชิ้นส่วน"></aside>
+    <div id="cams"></div>
+    <button id="pwr">เปิดเครื่อง</button>
+    <div id="opts">
+      <select id="mode" aria-label="โหมด">
+        <option value="0">โหมดฝึก</option>
+        <option value="1">โหมดท้าทาย</option>
+      </select>
+      <select id="fest" aria-label="เทศกาล">
+        <option value="ny">ปีใหม่</option>
+        <option value="sk">สงกรานต์</option>
+        <option value="lk">ลอยกระทง</option>
+        <option value="hw">ฮาโลวีน</option>
+        <option value="xm">คริสต์มาส</option>
+        <option value="no">วันปกติ</option>
+      </select>
+      <select id="time" aria-label="ช่วงเวลา">
+        <option value="0">เช้า</option>
+        <option value="1">กลางวัน</option>
+        <option value="2">เย็น</option>
+      </select>
+      <button id="music">เปิดเพลง</button><button id="openspec">เลือกสเปก</button
+      ><button id="again">เริ่มใหม่</button><span id="score"></span>
+    </div>
+    <div id="spec">
+      <div>
+        <b>เลือกสเปกคอมพิวเตอร์</b>
+        <div id="speclist"></div>
+        <div id="warn"></div>
+        <button id="go">เริ่มประกอบ</button>
+      </div>
+    </div>
+    <div id="tip"></div>
+    <div id="msg" role="status"></div>
+    <div id="boot">
+      <div><span id="bt"></span><br /><button id="bc">ปิดหน้าจอ</button></div>
+    </div>
+    <script src="three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
